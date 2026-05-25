@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;   
+}
+section{
+    margin: 25vh;
+    display: flex;
+    justify-content: space-between;
+    gap: 10vh;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    border: solid 2px;
+    height: 500px;
+    align-items: center;
+    
+}
